@@ -64,8 +64,7 @@ class LeftDrawer extends StatelessWidget {
               if (!ok || !context.mounted) return;
               await navigator.push(
                 MaterialPageRoute<void>(
-                  builder: (_) =>
-                      const ProjectFormPage(), // sesuaikan nama class form kamu
+                  builder: (_) => const ProjectFormPage(),
                 ),
               );
               /*
@@ -77,12 +76,13 @@ class LeftDrawer extends StatelessWidget {
             leading: const Icon(Icons.add_circle_outline),
             title: const Text('Add Experience'),
             // Navigasi ke halaman tambah proyek
-            onTap: () {
-              Navigator.push(
-                context,
-                MaterialPageRoute(
-                  builder: (context) => const ExperienceFormPage(),
-                ),
+            onTap: () async {
+              final navigator = Navigator.of(context);
+              navigator.pop(); // tutup drawer dulu
+              final ok = await ensureLoggedIn(context);
+              if (!ok || !context.mounted) return;
+              await navigator.push(
+                MaterialPageRoute(builder: (_) => const ExperienceFormPage()),
               );
               /*
               TODO: Buatlah routing ke halaman ProjectFormPage yang akan dibuat nanti.

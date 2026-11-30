@@ -12,7 +12,7 @@ class Project {
     this.link = '',
     this.image = '',
     // TODO: Add required parameters for description, techStack, and projectUrl
-    // TODO: Add optional parameter projectImsageUrl (default '') and nullable id
+    // TODO: Add optional parameter projectImsageUrl (default '') and nullable id=
   });
   factory Project.fromJson(Map<String, dynamic> json) =>
       _$ProjectFromJson(json);
