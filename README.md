@@ -1,3 +1,5 @@
+[![Build Status](https://github.com/USERNAME_GITHUB/myportofolio_mobile/actions/workflows/main.yaml/badge.svg)](https://github.com/USERNAME_GITHUB/myportofolio_mobile/actions/workflows/main.yaml)
+
 Nama: Cheryl Mahira Indarto
 Npm: 2506606093
 Kelas: PBP A
